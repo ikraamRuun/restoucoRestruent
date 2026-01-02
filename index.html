@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restauco restaurant</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Mitr:wght@300;400;500;600&family=Raleway:wght@300;400;500&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    /* HERO WRAPPER  */
+    .hero-wrapper {
+      position: relative;
+      min-height: 100vh;
+      background: #dfd2bf;
+      overflow: hidden;
+    }
+
+    /* RIGHT IMAGE  */
+    .img_side {
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 50%;
+      height: 100%;
+      z-index: 1;
+    }
+
+    .img_side img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+
+
+    /*  HERO  */
+    .hero {
+      position: relative;
+      z-index: 2;
+      height: 95vh;
+      display: flex;
+      align-items: center;
+    }
+
+    .Home-container {
+      width: 80%;
+      margin: auto;
+    }
+
+    .hero-content-left {
+      width: 50%;
+    }
+
+    .hero-content-left h1 {
+      width: 90%;
+      font-family: "Mitr", sans-serif;
+      font-size: 58px;
+      color: var(--nav-colors);
+      margin-bottom: 20px;
+    }
+
+    .hero-content-left p {
+      font-family: "Raleway", sans-serif;
+      font-size: 22px;
+      color: var(--p-colors);
+      line-height: 1.5;
+    }
+
+    .btns {
+      margin-top: 35px;
+      display: flex;
+      gap: 25px;
+      align-items: center;
+    }
+
+    .menu {
+      background: var(--button-colors);
+      border: none;
+      color: #fff;
+      padding: 15px 40px;
+      border-radius: 30px;
+      font-size: 17px;
+      font-family: "Mitr", sans-serif;
+      cursor: pointer;
+    }
+
+    .menu:hover {
+      background-color: #dc4620;
+
+    }
+
+    .icon {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .icon a {
+      text-decoration: none;
+      color: var(--button-colors);
+      font-size: 18px;
+    }
+
+    .healthy-food-content {
+      text-align: center;
+      margin-top: 10%;
+    }
+
+    .healthy-food-content h1 {
+      font-family: "Mitr", sans-serif;
+      font-weight: 500;
+      font-size: 40px;
+      margin-bottom: 15px;
+    }
+
+    .healthy-food-content p {
+      font-family: "Raleway", sans-serif;
+      font-weight: normal;
+      font-size: 20px;
+      color: var(--p-colors);
+      line-height: 1.5;
+      margin-bottom: 60px;
+    }
+
+    .food-cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 30px;
+      text-align: center;
+
+
+    }
+
+    .food-card {
+      background-color: #fff;
+      border: 1px solid #bebebe;
+      border-radius: 8px;
+      padding: 40px 25px;
+    }
+
+    .food-card:hover {
+      border: none;
+      box-shadow: 2px 3px 10px #e35c3a7a;
+      color: var(--button-colors);
+    }
+
+    .food-card img {
+      margin-top: 25px;
+    }
+
+    .food-card h2 {
+      font-family: "Mitr", sans-serif;
+      font-weight: 500;
+      font-size: 25px;
+      margin-bottom: 15px;
+      margin-top: 15px;
+    }
+
+    .food-card p {
+      width: 80%;
+      margin: auto;
+      font-family: "Raleway", sans-serif;
+      font-weight: normal;
+      font-size: 20px;
+      color: var(--p-colors);
+      line-height: 1.5;
+      margin-bottom: 30px;
+    }
+
+    /* review customer */
+    .review-content {
+      text-align: center;
+    }
+
+    .review-content h1 {
+      font-family: "Mitr", sans-serif;
+      font-weight: 500;
+      font-size: 40px;
+      margin-bottom: 15px;
+    }
+
+    .review-content p {
+      font-family: "Raleway", sans-serif;
+      font-weight: normal;
+      font-size: 20px;
+      color: var(--p-colors);
+      line-height: 1.5;
+      margin-bottom: 60px;
+    }
+
+    .review-cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 30px;
+      text-align: center;
+
+
+    }
+
+    .review-card {
+      background-color: #fff;
+      border: 1px solid #bebebe;
+      border-radius: 8px;
+      padding: 40px 25px;
+
+
+    }
+
+    .review-card:hover {
+      border: none;
+      box-shadow: 2px 3px 10px #e35c3a7a;
+    }
+
+    .review-card img {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 20px;
+    }
+
+    .review-card p {
+      font-family: "Raleway", sans-serif;
+      font-weight: normal;
+      font-size: 20px;
+      color: var(--p-colors);
+      line-height: 1.5;
+      margin-bottom: 30px;
+
+    }
+
+    .line {
+      width: 60px;
+      height: 2px;
+      background: #bebebe;
+      margin: 0 auto 20px;
+    }
+
+    .stars {
+      margin-top: 25px;
+      color: var(--button-colors);
+      margin-bottom: 10px;
+    }
+
+    .stars span {
+      color: var(--p-colors);
+
+    }
+
+    /* end review customer */
+
+    /* instagram */
+
+    .instagram {
+      position: relative;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+    }
+
+    /* images */
+    .instagram div img {
+      width: 100%;
+      height: 280px;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* ICON CONTAINER */
+    .insta-icon {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      z-index: 10;
+    }
+
+    /* LINK STYLE */
+    .insta-tag {
+      background: #fff;
+      padding: 14px 35px;
+      border-radius: 40px;
+      color: #e35b3a;
+      font-weight: 600;
+      font-size: 18px;
+      text-decoration: none;
+
+      display: flex;
+      align-items: center;
+      gap: 10px;
+
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    }
+
+    /* ICON COLOR */
+    .insta-tag i {
+      font-size: 20px;
+    }
+
+   
+  </style>
+</head>
+
+<body>
+
+  <div class="hero-wrapper">
+
+    <!-- RIGHT IMAGE -->
+    <div class="img_side">
+      <img src="assets/h1_hero1.jpg" alt="">
+    </div>
+
+
+
+    <!-- HEADER -->
+    <header>
+      <div class="navbar">
+        <div class="logo1">
+          <img src="assets/logo.png" alt="">
+        </div>
+
+        <input type="checkbox" id="menu-toggle">
+
+        <label for="menu-toggle" class="menu-btn">
+          <i class="fa-solid fa-bars"></i> MENU
+        </label>
+
+        <nav>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="Menu.html">Menu</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">About</a></li>
+        </nav>
+
+        <div class="right-nav">
+          <div class="Book">
+            <a href="#">Book a Table</a>
+          </div>
+          <div class="call">
+            <div class="images">
+              <img src="assets/call.png" alt="">
+            </div>
+            <div class="tell">+10 (78) 783 3674</div>
+
+          </div>
+
+
+        </div>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <div class="hero">
+      <section class="Home-container">
+        <div class="hero-content-left">
+          <h1>Meet, Eat & Enjoy the true taste</h1>
+          <p>
+            Making a reservation at Delicious restaurant is easy <br>
+            and takes just a couple of minutes
+          </p>
+
+          <div class="btns">
+            <button class="menu">Our Menu</button>
+            <div class="icon">
+              <img src="assets/play-button.svg" alt="">
+              <a href="#">Watch Video</a>
+            </div>
+          </div>
+        </div>
+
+
+      </section>
+
+      
+     
+    </div>
+  </div>
+
+  <!-- healthy food -->
+
+  <section class="container">
+
+    <div class="healthy-food-content">
+      <h1>Best way to eat healthy food</h1>
+      <p>Making a reservation at Délicious restaurant is easy and takes just <br>a couple of minutes.</p>
+    </div>
+
+    <div class="food-cards">
+      <div class="food-card">
+        <img src="assets/services1.svg" alt="">
+        <h2>Healthy Meal</h2>
+        <p>Making a reservation at Délicious restaurant is easy and takes just a couple of minutes.</p>
+      </div>
+
+      <div class="food-card">
+
+        <img src="assets/services2.svg" alt="">
+        <h2>Fast Food</h2>
+        <p>Making a reservation at Délicious restaurant is easy and takes just a couple of minutes.</p>
+      </div>
+
+      <div class="food-card">
+
+        <img src="assets/services3.svg" alt="">
+        <h2>Delicious Coffee</h2>
+        <p>Making a reservation at Délicious restaurant is easy and takes just a couple of minutes.</p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- customer review -->
+
+  <section class="container">
+    <div class="review-content">
+      <h1>What our customer sayes</h1>
+      <p>Making a reservation at Délicious restaurant is easy and takes just <br>a couple of minutes.</p>
+
+    </div>
+    <div class="review-cards">
+      <div class="review-card">
+        <img src="assets/customer1.jpg" alt="">
+        <p>Making reservation at Delicious restaurant is easy and takes just a couple of minutes midst tree form seas
+        </p>
+        <div class="line">
+        </div>
+
+
+        <div class="stars">
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i><span> -Robert</span>
+        </div>
+      </div>
+
+
+
+      <div class="review-card">
+        <img src="assets/customer2.jpg" alt="">
+        <p>Making reservation at Delicious restaurant is easy and takes just a couple of minutes midst tree form seas
+        </p>
+        <div class="line">
+
+        </div>
+        <div class="stars">
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i><span> -Robert</span>
+        </div>
+      </div>
+
+      <div class="review-card">
+        <img src="assets/customer3.jpg" alt="">
+        <p>Making reservation at Delicious restaurant is easy and takes just a couple of minutes midst tree form seas
+        </p>
+        <div class="line">
+
+        </div>
+
+
+        <div class="stars">
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i><span> -Robert</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- instagram -->
+
+
+  <div class="instagram">
+    <div class="instra1"><img src="assets/instra1.jpg" alt=""></div>
+    <div class="instra2"><img src="assets/instra2.jpg" alt=""></div>
+    <div class="instra3"><img src="assets/instra4.jpg" alt=""></div>
+    <div class="instra4"><img src="assets/instra2.jpg" alt=""></div>
+    <div class="insta-icon">
+      <a href="#" class="insta-tag">
+        <i class="fa-brands fa-instagram"></i>@restauco </a>
+    </div>
+  </div>
+
+  <!-- footer -->
+
+  <div class="footer">
+    <footer class="container">
+      <div class="footer-container">
+
+
+        <!-- Column 1 -->
+        <div class="footer-col">
+          <div class="logo">
+            <img src="assets/logo.png" alt="">
+
+          </div>
+
+          <p>
+            Land behold it created good saw after she'd Our <br> set living.
+            Signs midst dominion creepeth <br> morning laboris nisi ut aliquip.
+
+          </p>
+
+          <div class="socials">
+            <i class="fab fa-twitter"></i>
+            <i class="fab fa-facebook-f"></i>
+            <i class="fab fa-linkedin-in"></i>
+            <i class="fab fa-pinterest-p"></i>
+          </div>
+        </div>
+
+        <!-- Column 2 -->
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <ul>
+            <li>Home</li>
+            <li>About</li>
+            <li>Services</li>
+            <li>Blog</li>
+            <li>Contact</li>
+          </ul>
+        </div>
+
+        <!-- Column 3 -->
+        <div class="footer-col">
+          <h3>Cakes</h3>
+          <ul>
+            <li>Blackforest</li>
+            <li>Bodhubon</li>
+            <li>Rongdhonu</li>
+            <li>Meghrong</li>
+          </ul>
+        </div>
+
+        <!-- Column 4 -->
+        <div class="footer-col">
+          <h3>Contact Us</h3>
+          <p>76/A, Green Lane, Dhanmondi, NYC</p>
+          <div class="phone">
+            <a href="#">+10(78)738-9083</a>
+          </div>
+          <div class="email">
+            <a href="#">restauco89@gmail.com</a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="copyright">
+        Copyright ©2025 All rights reserved | This Template is made with ❤️ by Colorlib
+      </div>
+
+
+
+    </footer>
+
+
+  </div>
+
+
+  <!-- scoll buttun -->
+
+  <div class="scroll-top">
+    <a href="#"><i class="fa-solid fa-arrow-up"></i></a>
+  </div>
+
+</body>
+
+</html>

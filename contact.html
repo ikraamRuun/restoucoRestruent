@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restauco restaurant</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Mitr:wght@200;300;400;500;600;700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet">
+  <!-- raleway -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Mitr:wght@200;300;400;500;600;700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    /*HERO  */
+    .hero {
+      position: relative;
+      height: 65vh;
+      display: flex;
+      align-items: center;
+      margin-bottom: 10%;
+    }
+
+    .hero-content-left h1 {
+      font-family: "Mitr", sans-serif;
+      font-size: 3.5rem;
+      font-weight: 500;
+      color: var(--nav-colors);
+      margin-bottom: 20px;
+    }
+
+    .hero-content-left p {
+      font-family: "Raleway", sans-serif;
+      font-size: 1.4rem;
+      color: var(--p-colors);
+      line-height: 1.5;
+    }
+
+    .contact {
+      margin-bottom: 100px;
+    }
+
+    h2 {
+      font-size: 26px;
+      font-weight: bold;
+      font-family: "Mitr", sans-serif;
+      color: var(--nav-colors);
+      margin-bottom: 30px;
+    }
+
+    .content-wrapper {
+      display: flex;
+      gap: 10%;
+    }
+
+    .form-side {
+      flex: 2;
+    }
+
+    textarea,
+    input {
+      width: 100%;
+      border: 1px solid #e5e5e5;
+      padding: 15px;
+      margin-bottom: 20px;
+      font-size: 14px;
+      color: #888;
+      outline: none;
+    }
+
+    textarea {
+      height: 160px;
+      resize: none;
+    }
+
+    .row {
+      display: flex;
+      gap: 20px;
+    }
+
+    .send-btn {
+      border: 2px solid #ededed;
+      background: transparent;
+      color: var(--button-colors);
+      padding: 20px 40px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .send-btn:hover {
+      background: var(--button-colors);
+      color: white;
+    }
+
+    /* Info Side Styling */
+    .info-side {
+      flex: 1;
+    }
+
+    .info-item {
+      display: flex;
+      align-items: flex-start;
+      margin-bottom: 25px;
+      gap: 20px;
+    }
+
+    .info-item i {
+      font-size: 24px;
+      color: #888;
+      margin-top: 5px;
+    }
+
+    .info-item .title {
+      font-weight: bold;
+      color: #333;
+      font-family: sans-serif;
+      margin: 0;
+    }
+
+    .info-item .sub-text {
+      color: #999;
+      font-size: 15px;
+      margin: 3px 0 0 0;
+    }
+
+    /* CONTACT PAGE*/
+@media (max-width: 768px) {
+  .content-wrapper {
+    flex-direction: column;
+  }
+
+  .row {
+    flex-direction: column;
+  }
+}
+  </style>
+</head>
+
+<body>
+  <div class="hero-wrapper">
+
+    <!-- RIGHT IMAGE -->
+    <div class="img_side">
+      <img src="assets/h1_hero1.jpg" alt="">
+    </div>
+
+    <!-- HEADER -->
+    <header>
+      <div class="navbar">
+        <div class="logo1">
+          <img src="assets/logo.png" alt="">
+        </div>
+
+       <input type="checkbox" id="menu-toggle">
+
+        <label for="menu-toggle" class="menu-btn">
+          <i class="fa-solid fa-bars"></i> MENU
+        </label>
+
+        <nav>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="Menu.html">Menu</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">About</a></li>
+        </nav>
+
+        <div class="right-nav">
+          <div class="Book">
+            <a href="#">Book a Table</a>
+          </div>
+          <div class="call">
+            <div class="images">
+              <img src="assets/call.png" alt="">
+            </div>
+            <div class="tell">+10 (78) 783 3674</div>
+
+          </div>
+
+
+        </div>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <div class="hero">
+      <section class="container">
+        <div class="hero-content-left">
+          <h1>Contact Us</h1>
+          <p>
+            Making a reservation at Delicious restaurant is easy <br>
+            and takes just a couple of minutes
+          </p>
+
+
+        </div>
+      </section>
+    </div>
+
+  </div>
+
+  <!-- map -->
+  <section class="container">
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d510361.3459279417!2d45.077915643385744!3d2.076637955864555!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3d58425955ce6b53%3A0xbb20eaaa52cc59d9!2sMogadishu!5e0!3m2!1sen!2sso!4v1766994642235!5m2!1sen!2sso"
+      width="100%" height="600" style="border:0;" allowfullscreen="" loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade"></iframe>
+  </section>
+
+  <!-- form -->
+  <div class="contact">
+
+    <section class="container">
+      <h2>Get in Touch</h2>
+
+      <div class="content-wrapper">
+        <div class="form-side">
+          <textarea placeholder="Enter Message"></textarea>
+          <div class="row">
+            <input type="text" placeholder="Enter your name">
+            <input type="email" placeholder="Email" >
+          </div>
+          <input type="text" placeholder="Enter Subject">
+          <button class="send-btn">SEND</button>
+        </div>
+
+        <div class="info-side">
+          <div class="info-item">
+            <i class="fa-solid fa-house"></i>
+            <div>
+              <p class="title">Buttonwood, California.</p>
+              <p class="sub-text">Rosemead, CA 91770</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <i class="fa-solid fa-tablet-screen-button"></i>
+            <div>
+              <p class="title">+1 253 565 2365</p>
+              <p class="sub-text">Mon to Fri 9am to 6pm</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <i class="fa-regular fa-envelope"></i>
+            <div>
+              <p class="title">support@colorlib.com</p>
+              <p class="sub-text">Send us your query anytime!</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+
+  <div class="scroll-top">
+    <a href="#"><i class="fa-solid fa-arrow-up"></i></a>
+  </div>
+
+  <!-- Footer -->
+
+  <div class="footer">
+
+    <footer class="container">
+      <div class="footer-container">
+
+        <!-- Column 1 -->
+        <div class="footer-col">
+          <div class="logo">
+            <img src="assets/logo.png" alt="">
+
+          </div>
+
+          <p>
+            Land behold it created good saw after she'd Our <br> set living.
+            Signs midst dominion creepeth <br> morning laboris nisi ut aliquip.
+
+          </p>
+
+          <div class="socials">
+            <i class="fab fa-twitter"></i>
+            <i class="fab fa-facebook-f"></i>
+            <i class="fab fa-linkedin-in"></i>
+            <i class="fab fa-pinterest-p"></i>
+          </div>
+        </div>
+
+        <!-- Column 2 -->
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <ul>
+            <li>Home</li>
+            <li>About</li>
+            <li>Services</li>
+            <li>Blog</li>
+            <li>Contact</li>
+          </ul>
+        </div>
+
+        <!-- Column 3 -->
+        <div class="footer-col">
+          <h3>Cakes</h3>
+          <ul>
+            <li>Blackforest</li>
+            <li>Bodhubon</li>
+            <li>Rongdhonu</li>
+            <li>Meghrong</li>
+          </ul>
+        </div>
+
+        <!-- Column 4 -->
+        <div class="footer-col">
+          <h3>Contact Us</h3>
+          <p>76/A, Green Lane, Dhanmondi, NYC</p>
+          <div class="phone">
+            <a href="#">+10(78)738-9083</a>
+          </div>
+          <div class="email">
+            <a href="#">restauco89@gmail.com</a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="copyright">
+        Copyright ©2025 All rights reserved | This template is made with ❤️ by Colorlib
+      </div>
+
+
+
+    </footer>
+
+
+  </div>
+
+</body>
+
+</html>

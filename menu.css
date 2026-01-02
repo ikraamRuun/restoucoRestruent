@@ -1,0 +1,339 @@
+.hero {
+  position: relative;
+  height: 65vh;
+  display: flex;
+  align-items: center;
+  margin-bottom: 10%;
+}
+
+.hero-content-left h1 {
+  font-family: "mitr", sans-serif;
+  font-size: 5rem;
+  font-weight: 500;
+  margin-bottom: 20px;
+  color: var(--nav-colors);
+}
+
+.hero-content-left p {
+  font-family: "Raleway", sans-serif;
+  font-weight: normal;
+  font-size: 22px;
+  color: var(--p-colors);
+  line-height: 1.5;
+}
+
+h1 {
+  font-family: "mitr", sans-serif;
+  font-size: 2.6rem;
+  font-weight: 500;
+  margin-bottom: 15px;
+  color: var(--nav-colors);
+
+}
+
+p {
+  font-size: 1.2rem;
+}
+
+.food-menu {
+  position: relative;
+}
+
+.food-menu-content {
+  margin-bottom: 6%;
+}
+
+.food-menu-content h1 {
+  font-size: 3rem;
+}
+
+.food-menu-content p {
+  font-family: "Raleway", sans-serif;
+  line-height: 1.5;
+  color: var(--p-colors);
+  font-size: 22px;
+
+}
+
+.btn {
+  position: absolute;
+  right: 0;
+  top: 0;
+  background-color: var(--button-colors);
+  color: white;
+  border: none;
+  font-family: "mitr", sans-serif;
+  padding: 12px 30px;
+  border-radius: 30px;
+  font-size: 17px;
+
+}
+.btn:hover{
+    background-color: #dc4620;
+
+}
+
+.menu-navbar {
+  display: flex;
+  gap: 35px;
+  border-bottom: 1px solid gray;
+}
+
+.menu-navbar li {
+  list-style: none;
+  font-size: 22px;
+  font-family: "Mitr", sans-serif;
+  font-weight: 500;
+  margin-bottom: 25px;
+}
+
+.menu-navbar li a {
+  text-decoration: none;
+  color: #464646;
+  position: relative;
+  padding-bottom: 26px;
+  transition: color 0.3s ease;
+}
+
+/* Underline */
+.menu-navbar li a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0%;
+  height: 4px;
+  background-color: var(--button-colors);
+  transition: width 0.3s ease-in-out;
+}
+
+/* Hover underline */
+.menu-navbar li a:hover::after {
+  width: 100%;
+}
+
+/* Focus underline */
+.menu-navbar li a:focus::after {
+  width: 100%;
+}
+
+.menu-navbar li.active a::after {
+  width: 100%;
+}
+
+.menu-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  text-align: center;
+  margin-top: 8%;
+}
+
+.menu-card {
+  background-color: #fff;
+  border: 1px solid #bebebe;
+  border-radius: 8px;
+  padding: 40px 25px;
+
+}
+
+.menu-card img {
+  width: 230px;
+  transition: 0.3s ease;
+
+}
+
+.menu-card:hover {
+  border: none;
+  box-shadow: 2px 3px 10px #e35c3a7a;
+}
+
+.menu-card:hover img {
+  width: 200px;
+  height: 200px;
+}
+
+
+.menu-card h2 {
+  font-family: "Mitr", sans-serif;
+  font-weight: 500;
+  font-size: 25px;
+  margin-bottom: 15px;
+  margin-top: 15px;
+}
+
+.menu-card p {
+  width: 80%;
+  margin: auto;
+  font-family: "Raleway", sans-serif;
+  font-weight: normal;
+  font-size: 20px;
+  color: var(--p-colors);
+  line-height: 1.5;
+  margin-bottom: 30px;
+}
+
+.order {
+  position: relative;
+  text-decoration: none;
+  color: var(--button-colors);
+  font-size: 22px;
+  font-weight: 500;
+  display: inline-block;
+  padding-bottom: 15px;
+}
+
+.order:hover {
+  font-size: 25px;
+  transition: 0.3s ease;
+}
+
+.order::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: 100%;
+  height: 3px;
+  background: var(--button-colors);
+  margin-left: -50%;
+}
+
+.imag {
+  position: relative;
+}
+
+.price {
+  position: absolute;
+  bottom: 30px;
+  right: 80px;
+  width: 65px;
+  height: 65px;
+  background: #e35b3a;
+  color: #fff;
+  font-size: 20px;
+  font-weight: bold;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.25);
+}
+
+.instagram {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+/* images */
+.instagram div img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  display: block;
+}
+
+/* ICON CONTAINER */
+.insta-icon {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 10;
+}
+
+/* LINK STYLE */
+.insta-tag {
+  background: #fff;
+  padding: 14px 35px;
+  border-radius: 40px;
+  color: #e35b3a;
+  font-weight: 600;
+  font-size: 18px;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* ICON COLOR */
+.insta-tag i {
+  font-size: 20px;
+}
+
+/* ================= ADDED: FOOD MENU ================= */
+
+
+@media (max-width: 992px) {
+   .menu-cards{
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  
+}
+
+/* ================= FOOD MENU - MOBILE*/
+@media (max-width: 766px) {
+
+  /* Section spacing */
+  .food-menu {
+    text-align: left;
+    gap: 25px;
+  }
+
+  /* Title & text */
+  .food-menu-content h1 {
+    font-size: 30px;
+    line-height: 1.3;
+    margin-bottom: 15px;
+  }
+
+  .food-menu-content p {
+    font-size: 22px;
+    line-height: 1.6;
+  }
+
+  /* Button */
+  .food-menu-content .btn {
+    margin: 20px 0 30px;
+    padding: 14px 40px;
+    font-size: 16px;
+  }
+
+  .menu-navbar {
+    display: flex;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+  }
+
+  
+  
+
+  .menu-navbar li a {
+    font-size: 18px;
+  }
+
+  /* Menu cards */
+  .menu-cards {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .menu-card {
+    text-align: center;
+  }
+
+  .menu-card h2 {
+    font-size: 20px;
+  }
+
+  .menu-card p {
+    font-size: 15px;
+  }
+}
+
+
+
+
